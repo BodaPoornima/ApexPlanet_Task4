@@ -1,0 +1,282 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    color: #222;
+}
+.header-main {
+    text-align: center;
+    padding-top: 28px;
+    padding-bottom: 12px;
+    background: linear-gradient(90deg, #4267b2 13%, #fcae88 100%);
+    color: #fff;
+    border-bottom: 4px solid #ffd980;
+}
+.header-main h1 {
+    margin: 0 0 7px 0;
+    font-size: 2.3em;
+    letter-spacing: 1px;
+}
+#main-nav {
+    background: #34495e;
+    text-align: center;
+    padding: 17px 0 13px 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    min-height: 28px;
+}
+.nav-btn {
+    color: #fff;
+    background: #4267b2;
+    border: none;
+    border-radius: 7px;
+    font-size: 1em;
+    font-weight: bold;
+    margin: 0 14px;
+    padding: 10px 26px;
+    cursor: pointer;
+    transition: background 0.21s;
+}
+.nav-btn:hover {
+    background: #ffd980;
+    color: #34495e;
+}
+.container {
+    max-width: 860px;
+    margin: 35px auto 50px;
+    padding: 0 14px 60px;
+}
+.switchable-section {
+    background: #fff;
+    border-radius: 13px;
+    margin-top: 28px;
+    box-shadow: 0 2px 14px rgba(52, 73, 94, 0.14);
+    padding: 38px;
+    transition: all 0.2s;
+}
+.project-card {
+    background: #e2efff;
+    margin-bottom: 16px;
+    padding: 16px;
+    border-radius: 9px;
+    box-shadow: 0 1px 7px rgba(66, 103, 178, 0.09);
+}
+/* Form */
+form input, form textarea {
+    display: block;
+    width: 98%;
+    margin: 10px 0 17px 0;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccd6dd;
+    font-size: 1em;
+}
+form button {
+    padding: 10px 26px;
+    background: #4267b2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+form button:hover {
+    background: #2d3e50;
+}
+
+/* To-Do List */
+.todo-container {
+    background: #e7fcfc;
+    margin-top: 15px;
+    padding: 30px;
+    border-radius: 11px;
+    box-shadow: 0 2px 11px rgba(0,0,0,0.07);
+}
+#taskInput {
+    width: 70%;
+    padding: 8px;
+    margin-right: 7px;
+    border-radius: 6px;
+    border: 1px solid #b2fefa;
+}
+.todo-container button {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #1883b9;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+#taskList {
+    margin-top: 22px;
+    list-style: none;
+    padding: 0;
+}
+#taskList li {
+    background: #f0fdff;
+    margin-bottom: 10px;
+    padding: 9px 18px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#taskList li.completed {
+    text-decoration: line-through;
+    color: #95a5a6;
+}
+.delete-btn {
+    background: #fa7e70;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 12px;
+    padding: 5px 10px;
+}
+
+/* Product Listings */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin: 24px 0;
+}
+.controls select,
+.controls button {
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 1em;
+    border: 1px solid #fda085;
+}
+.controls button {
+    background: #e67e22;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+.controls button:hover {
+    background: #d35400;
+}
+#productList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 14px;
+}
+.product-card {
+    background: #fff8ee;
+    border-radius: 10px;
+    box-shadow: 0 2px 11px rgba(230, 126, 34, 0.09);
+    padding: 22px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    min-height: 215px;
+    position: relative;
+}
+.product-card h3 { margin-bottom: 8px; }
+.product-card .price {
+    font-size: 1.2em;
+    color: #e67e22;
+    margin-bottom: 8px;
+}
+.product-card .rating {
+    padding: 3px 11px;
+    border-radius: 8px;
+    background: #ffe0b3;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.product-card .category {
+    font-size: 0.97em;
+    color: #7a7a7a;
+}
+.product-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: auto;
+}
+.product-actions button {
+    border: none;
+    border-radius: 6px;
+    font-size: 0.97em;
+    font-weight: bold;
+    padding: 8px 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.product-actions .add-btn {
+    background: #44b96b;
+    color: #fff;
+}
+.product-actions .add-btn:hover {
+    background: #2ead60;
+}
+.product-actions .purchase-btn {
+    background: #3972d4;
+    color: #fff;
+}
+.product-actions .purchase-btn:hover {
+    background: #2856a6;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0; top: 0; width: 100%; height: 100%;
+    overflow: auto;
+    background: rgba(44, 62, 80,0.35);
+}
+.modal-content {
+    background: #fff;
+    margin: 60px auto;
+    padding: 28px 28px 18px 28px;
+    border-radius: 11px;
+    max-width: 400px;
+    box-shadow: 0 0 25px rgba(44,62,80,0.21);
+    position: relative;
+}
+.close-btn {
+    color: #4267b2;
+    font-size: 1.9em;
+    position: absolute;
+    right: 13px;
+    top: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#cartItemsList {
+    list-style: none;
+    padding: 0;
+    max-height: 250px;
+    overflow-y: auto;
+}
+#cartItemsList li {
+    padding: 11px 7px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.remove-from-cart {
+    background: #fa7e70;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 0.96em;
+    padding: 5px 10px;
+    margin-left: 14px;
+    cursor: pointer;
+    transition: background 0.18s;
+}
+.remove-from-cart:hover {
+    background: #d64541;
+}
